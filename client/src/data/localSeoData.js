@@ -3,24 +3,48 @@ export const LOCAL_SEO_REGIONS = {
     slug: "nellore",
     city: "Nellore",
     region: "Andhra Pradesh",
-    seoTitle: "Robotics Lab Setup & STEM Education in Nellore | Stackenzo",
+    seoTitle: "Software Company, IT Services & Robotics Labs in Nellore | Stackenzo",
     metaDescription:
-      "Stackenzo provides Robotics Lab Setup for Schools, STEM education, robotics classes for students, and AI workshops in Nellore, Andhra Pradesh.",
+      "Stackenzo Private Limited is a technology company in Nellore, Andhra Pradesh delivering custom software development, web & mobile apps, AI R&D, and School Robotics Lab Setup.",
     keywords:
-      "Robotics Lab Setup in Nellore, Robotics Education in Andhra Pradesh, STEM Education in Nellore, School Robotics Programs Nellore",
-    headline: "Robotics Lab Setup & STEM Education in Nellore",
+      "Software Companies in Nellore, Software Company in Nellore, IT Services in Nellore, Robotics Lab Setup in Nellore, STEM Education in Nellore",
+    headline: "Software Engineering, IT Services & Robotics Labs in Nellore",
     subheadline:
-      "Headquartered in Nellore, Stackenzo works directly with local schools, colleges, and students to build hands-on robotics labs and practical STEM programs.",
+      "Headquartered in Nellore, Stackenzo Private Limited delivers custom web/mobile software, cloud SaaS, applied AI R&D, and turnkey school robotics labs.",
     localHighlights: [
-      "Direct on-campus lab installation, trainer deployment, and maintenance from our Nellore team",
-      "Weekend Sunday Robotics classes and summer STEM camps for Nellore school students",
-      "School demonstrations, teacher orientation, and annual student project showcases",
+      "Full-stack web, mobile app, HMS, HRM, and SaaS engineering from our Nellore headquarters",
+      "Direct on-campus Robotics Lab installation, trainer deployment, and STEM workshops in Nellore",
+      "Applied AI, Computer Vision, and IoT prototyping for regional enterprises and institutions",
     ],
     programs: [
+      "Custom Web Applications, Mobile Apps & Cloud SaaS Development",
+      "Enterprise Systems (HMS, HRM, Attendance & Fleet Platforms)",
       "Turnkey School Robotics Lab Setup (Silver, Gold & Platinum plans)",
-      "With-Trainer and Without-Trainer school delivery options",
-      "Robotics, Electronics, Coding, IoT & 3D Printing curriculum",
-      "College technical workshops and mentored student internships",
+      "Robotics, Electronics, Coding, IoT & 3D Printing programs",
+    ],
+  },
+  "software-company-nellore": {
+    slug: "software-company-nellore",
+    city: "Nellore",
+    region: "Andhra Pradesh",
+    seoTitle: "Software Company in Nellore | Web, Mobile & SaaS Development | Stackenzo",
+    metaDescription:
+      "Looking for software companies in Nellore? Stackenzo Private Limited builds custom web applications, mobile apps, cloud SaaS, HMS, HRM, and AI solutions in Nellore, AP.",
+    keywords:
+      "Software Companies in Nellore, Software Company in Nellore, Best IT Company in Nellore, Web Development in Nellore, Mobile App Development Nellore",
+    headline: "Software Development & IT Services Company in Nellore",
+    subheadline:
+      "Stackenzo Private Limited engineers reliable web platforms, mobile applications, cloud SaaS, and AI-powered systems for businesses and institutions in Nellore and across India.",
+    localHighlights: [
+      "In-person project discovery, architecture planning, and delivery support in Nellore",
+      "Production-tested healthcare, mobility, workforce, and assessment platforms",
+      "Dedicated R&D capability in Computer Vision, Applied AI, and Embedded IoT",
+    ],
+    programs: [
+      "Custom React, Node.js & Cloud SaaS Engineering",
+      "Cross-Platform Mobile App Development (Android & iOS)",
+      "Hospital Management (HMS), HRM & Attendance Automation",
+      "Technical Support, SEO & Digital Growth Solutions",
     ],
   },
   "andhra-pradesh": {

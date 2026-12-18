@@ -208,24 +208,25 @@ export const ROUTE_SEO = {
     ],
   },
   "/webservices": {
-    title: "IT Services, Web & Custom Software Engineering | Stackenzo",
+    title: "Software Company in Nellore | IT Services & Custom Software | Stackenzo",
     description:
-      "Stackenzo IT Services builds scalable web applications, mobile platforms, cloud SaaS, and enterprise software solutions.",
-    keywords: "Stackenzo IT Services, Web Engineering, SaaS Development, Custom Software India",
+      "Stackenzo is a Nellore-based software and IT services company building custom web applications, mobile apps, cloud SaaS, HMS, HRM, and enterprise platforms.",
+    keywords:
+      "Software Companies in Nellore, Software Company in Nellore, IT Services in Nellore, Web Development Company Nellore, Custom Software Andhra Pradesh",
     canonicalPath: "/WebServices",
     ogType: "website",
-    serviceType: "Custom Software, Web and Cloud Engineering",
+    serviceType: "Custom Software, Web and Cloud Engineering in Nellore",
     breadcrumbs: [
       { name: "Home", path: "/" },
       { name: "IT Services", path: "/WebServices" },
     ],
   },
   "/services": {
-    title: "Enterprise Software, EdTech & R&D Services | Stackenzo",
+    title: "IT Services & Software Development in Nellore | Stackenzo",
     description:
-      "Discover Stackenzo services across School Robotics Lab Setup, STEM training, custom software development, and applied R&D.",
+      "Discover Stackenzo services in Nellore and across India: custom software development, web & mobile apps, School Robotics Lab Setup, and applied R&D.",
     keywords:
-      "Robotics Lab Setup for Schools, STEM Lab Setup, IT Services, Applied R&D",
+      "Software Company in Nellore, IT Services Nellore, Robotics Lab Setup for Schools, STEM Lab Setup, Applied R&D",
     canonicalPath: "/Services/",
     ogType: "website",
     breadcrumbs: [
