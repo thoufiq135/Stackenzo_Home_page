@@ -34,7 +34,7 @@ const C = { dark: "#F04A06", mid: "#C5531A", gold: "#D4AF37", light: "#FFF4ED", 
    NAV SECTIONS
 ══════════════════════════════════════════════ */
 const NAV_SECTIONS = ["ct-hero", "ct-form", "ct-map", "ct-faq"];
-const NAV_LABELS   = ["Top", "Contact", "Location", "FAQ"];
+const NAV_LABELS = ["Top", "Contact", "Location", "FAQ"];
 
 /* ══════════════════════════════════════════════
    SCROLL DIR HOOK
@@ -56,10 +56,10 @@ function Reveal({ children, className = "", delay = 0, from = "bottom" }) {
   const dir = useScrollDir();
   const V = {
     bottom: { hidden: { y: 65, opacity: 0, scale: .96, filter: "blur(6px)" }, visible: { y: 0, opacity: 1, scale: 1, filter: "blur(0px)" }, exit: { y: -48, opacity: 0, scale: .97 } },
-    top:    { hidden: { y: -65, opacity: 0, scale: .96, filter: "blur(6px)" }, visible: { y: 0, opacity: 1, scale: 1, filter: "blur(0px)" }, exit: { y: 48, opacity: 0 } },
-    left:   { hidden: { x: -75, opacity: 0, scale: .96, filter: "blur(6px)" }, visible: { x: 0, opacity: 1, scale: 1, filter: "blur(0px)" }, exit: { x: 55, opacity: 0 } },
-    right:  { hidden: { x: 75, opacity: 0, scale: .96, filter: "blur(6px)" }, visible: { x: 0, opacity: 1, scale: 1, filter: "blur(0px)" }, exit: { x: -55, opacity: 0 } },
-    scale:  { hidden: { scale: .75, opacity: 0, filter: "blur(8px)" }, visible: { scale: 1, opacity: 1, filter: "blur(0px)" }, exit: { scale: .85, opacity: 0 } },
+    top: { hidden: { y: -65, opacity: 0, scale: .96, filter: "blur(6px)" }, visible: { y: 0, opacity: 1, scale: 1, filter: "blur(0px)" }, exit: { y: 48, opacity: 0 } },
+    left: { hidden: { x: -75, opacity: 0, scale: .96, filter: "blur(6px)" }, visible: { x: 0, opacity: 1, scale: 1, filter: "blur(0px)" }, exit: { x: 55, opacity: 0 } },
+    right: { hidden: { x: 75, opacity: 0, scale: .96, filter: "blur(6px)" }, visible: { x: 0, opacity: 1, scale: 1, filter: "blur(0px)" }, exit: { x: -55, opacity: 0 } },
+    scale: { hidden: { scale: .75, opacity: 0, filter: "blur(8px)" }, visible: { scale: 1, opacity: 1, filter: "blur(0px)" }, exit: { scale: .85, opacity: 0 } },
   };
   const { hidden, visible, exit } = V[from] || V.bottom;
   return (
@@ -82,9 +82,9 @@ function StaggerContainer({ children, className = "", stagger = 0.1, from = "bot
   const dir = useScrollDir();
   const base = {
     bottom: { hidden: { y: 55, opacity: 0, scale: .95, filter: "blur(5px)" }, visible: { y: 0, opacity: 1, scale: 1, filter: "blur(0px)" }, exit: { y: -38, opacity: 0 } },
-    left:   { hidden: { x: -55, opacity: 0 }, visible: { x: 0, opacity: 1 }, exit: { x: 38, opacity: 0 } },
-    right:  { hidden: { x: 55, opacity: 0 }, visible: { x: 0, opacity: 1 }, exit: { x: -38, opacity: 0 } },
-    scale:  { hidden: { scale: .75, opacity: 0 }, visible: { scale: 1, opacity: 1 }, exit: { scale: .85, opacity: 0 } },
+    left: { hidden: { x: -55, opacity: 0 }, visible: { x: 0, opacity: 1 }, exit: { x: 38, opacity: 0 } },
+    right: { hidden: { x: 55, opacity: 0 }, visible: { x: 0, opacity: 1 }, exit: { x: -38, opacity: 0 } },
+    scale: { hidden: { scale: .75, opacity: 0 }, visible: { scale: 1, opacity: 1 }, exit: { scale: .85, opacity: 0 } },
   };
   const { hidden, visible, exit } = base[from] || base.bottom;
   return (
@@ -94,12 +94,12 @@ function StaggerContainer({ children, className = "", stagger = 0.1, from = "bot
       variants={{
         hidden: {},
         visible: { transition: { staggerChildren: stagger } },
-        exit:    { transition: { staggerChildren: stagger / 2, staggerDirection: -1 } },
+        exit: { transition: { staggerChildren: stagger / 2, staggerDirection: -1 } },
       }}>
       {Array.isArray(children)
         ? children.map((child, i) => (
-            <Motion.div key={i} variants={{ hidden, visible, exit }} transition={{ duration: 0.7, ease: EASE_EXPO }}>{child}</Motion.div>
-          ))
+          <Motion.div key={i} variants={{ hidden, visible, exit }} transition={{ duration: 0.7, ease: EASE_EXPO }}>{child}</Motion.div>
+        ))
         : <Motion.div variants={{ hidden, visible, exit }} transition={{ duration: 0.7, ease: EASE_EXPO }}>{children}</Motion.div>
       }
     </Motion.div>
@@ -377,31 +377,31 @@ function AHeading({ children, className = "", delay = 0 }) {
    DATA
 ══════════════════════════════════════════════ */
 const contactInfo = [
-  { icon: Mail,    title: "Email Us",       details: "hello@stackenzo.com",              link: "mailto:hello@stackenzo.com" },
-  { icon: Phone,   title: "Call Us",        details: "+91 9247577906",                 link: "tel:+919247577906" },
-  { icon: MapPin,  title: "Visit Us",       details: "Nellore, Andhra Pradesh, India",   link: "https://www.google.com/maps" },
-  { icon: Clock,   title: "Working Hours",  details: "Mon - Sat: 9:00 AM - 6:00 PM",     link: "#" },
+  { icon: Mail, title: "Email Us", details: "hello@stackenzo.com", link: "mailto:hello@stackenzo.com" },
+  { icon: Phone, title: "Call Us", details: "+91 7032264238", link: "tel:+919247577906" },
+  { icon: MapPin, title: "Visit Us", details: "Nellore, Andhra Pradesh, India", link: "https://www.google.com/maps" },
+  { icon: Clock, title: "Working Hours", details: "Mon - Sat: 9:00 AM - 6:00 PM", link: "#" },
 ];
 
 const socialLinks = [
-  { icon: Linkedin,  name: "LinkedIn"  ,href :"https://www.linkedin.com/company/stackenzo/"},
-  { icon: Twitter,   name: "Twitter"   ,href:"https://x.com/Stackenzo"},
+  { icon: Linkedin, name: "LinkedIn", href: "https://www.linkedin.com/company/stackenzo/" },
+  { icon: Twitter, name: "Twitter", href: "https://x.com/Stackenzo" },
   { icon: Instagram, name: "Instagram", href: "https://www.instagram.com/stackenzo" },
-  { icon: Facebook,  name: "Facebook",  href: "https://www.facebook.com/stackenzo" },
-  { icon: Youtube,   name: "YouTube"   , href:"https://www.youtube.com/results?search_query=stackenzo"},
+  { icon: Facebook, name: "Facebook", href: "https://www.facebook.com/stackenzo" },
+  { icon: Youtube, name: "YouTube", href: "https://www.youtube.com/results?search_query=stackenzo" },
 ];
 
 const stats = [
-  { icon: Headphones, label: "24/7 Support",  },
-  { icon: Rocket,     label: "Fast Response", },
-  { icon: Shield,     label: "Secure",},
+  { icon: Headphones, label: "24/7 Support", },
+  { icon: Rocket, label: "Fast Response", },
+  { icon: Shield, label: "Secure", },
 ];
 
 const faqs = [
-  { q: "What are your response times?",             a: "We typically respond to all inquiries within 24 hours during business days, often much faster!" },
-  { q: "Do you offer free consultations?",           a: "Yes! We offer free initial consultations to discuss your project requirements and provide expert advice." },
-  { q: "Can I schedule a call?",                     a: "Absolutely! You can schedule a call by mentioning your preferred time in the contact form, and we'll send you a calendar invite." },
-  { q: "Do you work with international clients?",    a: "Yes, we work with clients globally and can accommodate different time zones with flexible scheduling." },
+  { q: "What are your response times?", a: "We typically respond to all inquiries within 24 hours during business days, often much faster!" },
+  { q: "Do you offer free consultations?", a: "Yes! We offer free initial consultations to discuss your project requirements and provide expert advice." },
+  { q: "Can I schedule a call?", a: "Absolutely! You can schedule a call by mentioning your preferred time in the contact form, and we'll send you a calendar invite." },
+  { q: "Do you work with international clients?", a: "Yes, we work with clients globally and can accommodate different time zones with flexible scheduling." },
 ];
 
 /* ══════════════════════════════════════════════
@@ -415,55 +415,55 @@ function Contact() {
   const [openFaq, setOpenFaq] = useState(null);
 
   const handleSubmit = async (e) => {
-  e.preventDefault();
-  setIsSubmitting(true);
-  
-  try {
-    const res = await fetch("https://stackenzo-backend.onrender.com/api/contact", {
-      method: "POST",
-      headers: { "Content-Type": "application/json" },
-      body: JSON.stringify(formData)
-    });
-    
-    const data = await res.json();
-    console.log("contact response", res.status, data);
+    e.preventDefault();
+    setIsSubmitting(true);
 
-    if (res.ok && data.success) {
-      // Success - show success message
-      setToast({ 
-        show: true, 
-        message: "Thank you! We'll contact you within 24 hours." 
+    try {
+      const res = await fetch("https://stackenzo-backend.onrender.com/api/contact", {
+        method: "POST",
+        headers: { "Content-Type": "application/json" },
+        body: JSON.stringify(formData)
       });
-      
-      // Reset form
-      setFormData({ 
-        name: "", 
-        email: "", 
-        phone: "", 
-        subject: "", 
-        message: "" 
+
+      const data = await res.json();
+      console.log("contact response", res.status, data);
+
+      if (res.ok && data.success) {
+        // Success - show success message
+        setToast({
+          show: true,
+          message: "Thank you! We'll contact you within 24 hours."
+        });
+
+        // Reset form
+        setFormData({
+          name: "",
+          email: "",
+          phone: "",
+          subject: "",
+          message: ""
+        });
+      } else {
+        // Error from backend
+        const errorMsg = data.errors
+          ? data.errors.map(e => e.msg || e.message).join(", ")
+          : data.message || "Failed to submit. Please try again.";
+
+        setToast({
+          show: true,
+          message: errorMsg
+        });
+      }
+    } catch (error) {
+      // Network or other error
+      setToast({
+        show: true,
+        message: "Error submitting. Please check your connection and try again."
       });
-    } else {
-      // Error from backend
-      const errorMsg = data.errors 
-        ? data.errors.map(e => e.msg || e.message).join(", ") 
-        : data.message || "Failed to submit. Please try again.";
-      
-      setToast({ 
-        show: true, 
-        message: errorMsg 
-      });
+    } finally {
+      setIsSubmitting(false);
     }
-  } catch (error) {
-    // Network or other error
-    setToast({ 
-      show: true, 
-      message: "Error submitting. Please check your connection and try again." 
-    });
-  } finally {
-    setIsSubmitting(false);
-  }
-};
+  };
 
   const handleChange = e => setFormData({ ...formData, [e.target.name]: e.target.value });
 
@@ -476,7 +476,7 @@ function Contact() {
   const heroY = useTransform(heroScroll, [0, 1], [0, -100]);
   const heroO = useTransform(heroScroll, [0, .6], [1, 0.9]);
   const heroS = useTransform(heroScroll, [0, 1], [1, .85]);
-  const bigY  = useTransform(heroScroll, [0, 1], [0, 160]);
+  const bigY = useTransform(heroScroll, [0, 1], [0, 160]);
 
   /* mouse parallax */
   const mx = useMotionValue(0), my = useMotionValue(0);
@@ -495,7 +495,7 @@ function Contact() {
   return (
     <div className="bg-white text-[#1A1A1A] min-h-screen overflow-x-hidden">
       <Toast message={toast.message} isVisible={toast.show} onClose={() => setToast({ show: false, message: "" })} />
-     
+
       <ScrollProgressBar />
       <SectionNavDots />
       <Navbar />
@@ -507,7 +507,7 @@ function Contact() {
 
         {/* animated gradient pulse */}
         <Motion.div className="absolute inset-0 z-[2] opacity-22"
-          animate={{ background: ["radial-gradient(circle at 20% 30%,rgba(230,107,38,0.18) 0%,transparent 40%)","radial-gradient(circle at 80% 70%,rgba(230,107,38,0.18) 0%,transparent 40%)","radial-gradient(circle at 20% 30%,rgba(230,107,38,0.18) 0%,transparent 40%)"] }}
+          animate={{ background: ["radial-gradient(circle at 20% 30%,rgba(230,107,38,0.18) 0%,transparent 40%)", "radial-gradient(circle at 80% 70%,rgba(230,107,38,0.18) 0%,transparent 40%)", "radial-gradient(circle at 20% 30%,rgba(230,107,38,0.18) 0%,transparent 40%)"] }}
           transition={{ duration: 10, repeat: Infinity, ease: "linear" }} />
 
         {/* mouse blobs */}
@@ -641,10 +641,10 @@ function Contact() {
 
                     <form onSubmit={handleSubmit} className="space-y-4 sm:space-y-5">
                       {[
-                        { name: "name",    label: "Your Name",       type: "text",  placeholder: "John Doe",              required: true  },
-                        { name: "email",   label: "Email Address",   type: "email", placeholder: "john@example.com",       required: true  },
-                        { name: "phone",   label: "Phone Number",    type: "tel",   placeholder: "+91 XXXXX XXXXX",        required: false },
-                        { name: "subject", label: "Subject",         type: "text",  placeholder: "How can we help you?",   required: true  },
+                        { name: "name", label: "Your Name", type: "text", placeholder: "John Doe", required: true },
+                        { name: "email", label: "Email Address", type: "email", placeholder: "john@example.com", required: true },
+                        { name: "phone", label: "Phone Number", type: "tel", placeholder: "+91 XXXXX XXXXX", required: false },
+                        { name: "subject", label: "Subject", type: "text", placeholder: "How can we help you?", required: true },
                       ].map((field, fi) => (
                         <Motion.div key={field.name} className="relative"
                           initial={{ opacity: 0, y: 20 }} whileInView={{ opacity: 1, y: 0 }}
@@ -810,7 +810,7 @@ function Contact() {
                         <p className="font-semibold text-base" style={{ color: C.dark }}>100% Response Rate</p>
                         <p className="text-sm" style={{ color: "rgba(26,26,26,0.65)" }}>We typically respond within 2 hours</p>
                         <div className="flex items-center gap-2 mt-2">
-                          
+
                           <p className="text-xs" style={{ color: "rgba(26,26,26,0.55)" }}>Trusted by 1000+ clients</p>
                         </div>
                       </div>
@@ -898,7 +898,7 @@ function Contact() {
                       style={{ background: openFaq === i ? `${C.gold}22` : C.light }}>
                       {openFaq === i
                         ? <Minus className="w-4 h-4 sm:w-5 sm:h-5" style={{ color: C.gold }} />
-                        : <Plus  className="w-4 h-4 sm:w-5 sm:h-5" style={{ color: C.gold }} />}
+                        : <Plus className="w-4 h-4 sm:w-5 sm:h-5" style={{ color: C.gold }} />}
                     </Motion.div>
                   </div>
                   <AnimatePresence>
