@@ -1,0 +1,9 @@
+User-agent: *
+Allow: /
+
+# Disallow internal admin and transient registration status URLs
+Disallow: /admin/
+Disallow: /workshop/success
+Disallow: /workshop/already-registered
+
+Sitemap: https://www.stackenzo.com/sitemap.xml

@@ -12,6 +12,7 @@ import { useState, useEffect, useRef } from "react";
 import Navbar from "./Navbar";
 import Footer from "./Footer";
 import Toast from "./Toast";
+import { trackConversion } from "./seo/analytics";
 import {
   Mail, Phone, MapPin, Send, MessageSquare,
   Clock, Linkedin, Twitter, Instagram, Facebook, Youtube,
@@ -436,6 +437,9 @@ function Contact() {
         });
 
         // Reset form
+        trackConversion("contact_enquiry_submitted", {
+          subject: formData.subject || "general",
+        });
         setFormData({
           name: "",
           email: "",

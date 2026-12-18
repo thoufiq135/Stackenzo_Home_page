@@ -14,12 +14,14 @@ function Footer() {
 
   const programs = [
     { name: "All Programs", path: "/Programs" },
+    { name: "Robotics Lab Setup", path: "/roboticlab" },
     { name: "School Programs", path: "/Robotics" },
     { name: "College Programs", path: "/WorkShops" },
   ];
 
   const company = [
     { name: "About Us", path: "/About" },
+    { name: "STEM & Robotics Blog", path: "/blog" },
     { name: "Career", path: "/Career" },
     { name: "Contact", path: "/Contact" },
   ];
@@ -46,7 +48,7 @@ function Footer() {
 
           {/* Logo + Contact */}
           <div className="text-center mb-10">
-            <img src="/images/final-logo.png" className="h-10 mx-auto mb-2" />
+            <img src="/images/final-logo.png" alt="Stackenzo Private Limited logo" loading="lazy" decoding="async" className="h-10 mx-auto mb-2" />
             <p className="font-semibold mb-4">Learn Build Inspire</p>
 
             <div className="flex flex-col gap-2 text-sm items-center mb-4">

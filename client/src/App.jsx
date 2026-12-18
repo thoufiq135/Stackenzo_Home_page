@@ -37,6 +37,11 @@ import Partners from "./Partners";
 import Internships from "./Internships";
 import LabSetup from "./LabSetup";
 import EdContact from "./Ed_contact";
+import { SeoManager } from "./seo/SeoManager";
+import Blog from "./pages/Blog";
+import BlogArticle from "./pages/BlogArticle";
+import LocalRoboticsPage from "./pages/LocalRoboticsPage";
+import NotFound from "./pages/NotFound";
 // import WelcomeDialog from "./WelcomeDialog";
 
 function App() {
@@ -78,6 +83,7 @@ function App() {
 
   return (
     <>
+      <SeoManager />
       <ScrollToTop />
       <Routes>
         <Route path="/" element={<Home />}/>
@@ -114,6 +120,10 @@ function App() {
         <Route path="/internships" element={<Internships />} />
         <Route path="/roboticlab" element={<LabSetup />} />
         <Route path = "/LabContact" element={<EdContact />} />
+        <Route path="/blog" element={<Blog />} />
+        <Route path="/blog/:slug" element={<BlogArticle />} />
+        <Route path="/locations/:city" element={<LocalRoboticsPage />} />
+        <Route path="*" element={<NotFound />} />
       </Routes>
     
       {/* <AnimatePresence>

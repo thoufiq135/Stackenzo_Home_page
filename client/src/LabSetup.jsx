@@ -21,6 +21,10 @@ import {
 import Navbar from "./Navbar";
 import Footer from "./Footer";
 import Toast from "./Toast";
+import { SeoHead } from "./seo/SeoManager";
+import { buildBreadcrumbSchema, buildFaqSchema, buildServiceSchema } from "./seo/schemas";
+import { trackConversion } from "./seo/analytics";
+import { LOCAL_SEO_LIST } from "./data/localSeoData";
 
 /* ══════════════════════════════════════════════
    EASING
@@ -644,6 +648,26 @@ function RoboticsLabPage() {
 
   return (
     <div className="bg-white text-gray-800 min-h-screen overflow-x-hidden">
+      <SeoHead
+        title="Robotics Lab Setup for Schools in India | Stackenzo"
+        description="Establish a future-ready robotics lab with Stackenzo. Explore school robotics lab setup, STEM learning, robotics kits, AI, coding and practical training solutions."
+        keywords="Robotics Lab Setup for Schools, Robotics Lab for Schools in India, AI and Robotics Lab for Schools, STEM Lab Setup, Robotics Kits for Schools, School Innovation Lab, 3D Printing for Students, Robotics Curriculum for Schools"
+        canonicalPath="/roboticlab"
+        extraSchemas={[
+          buildServiceSchema({
+            name: "Robotics Lab Setup for Schools in India",
+            description:
+              "Complete school robotics lab setup including robotics kits, AI, programming, electronics, 3D printing, and optional dedicated trainer support.",
+            urlPath: "/roboticlab",
+            serviceType: "Robotics and STEM Lab Setup for Schools",
+          }),
+          buildFaqSchema(FAQS),
+          buildBreadcrumbSchema([
+            { name: "Home", path: "/" },
+            { name: "Robotics Lab Setup", path: "/roboticlab" },
+          ]),
+        ]}
+      />
       <Toast message={toast.message} isVisible={toast.show} onClose={() => setToast({ show: false, message: "" })} />
       <ScrollProgressBar />
       <SectionNavDots />
@@ -1476,6 +1500,102 @@ function RoboticsLabPage() {
                 </AnimatePresence>
               </motion.div>
             ))}
+          </div>
+        </div>
+      </section>
+
+      {/* ═══ DELIVERY MODELS: WITH TRAINER VS WITHOUT TRAINER & REGIONAL LINKS ═══ */}
+      <section className="py-16 px-4 sm:px-6 bg-white border-t border-gray-100">
+        <div className="max-w-7xl mx-auto space-y-12">
+          <div className="text-center max-w-3xl mx-auto">
+            <SLabel text="Flexible Delivery" />
+            <h2 className="text-3xl sm:text-4xl font-bold text-gray-800">
+              Robotics Lab With Trainer &amp; Without Trainer
+            </h2>
+            <p className="mt-3 text-sm sm:text-base text-gray-600">
+              Choose the operational model that fits your school’s existing faculty capacity and academic timetable.
+            </p>
+          </div>
+
+          <div className="grid grid-cols-1 md:grid-cols-2 gap-6">
+            <div className="rounded-2xl border border-gray-200 bg-[#FFF4ED]/50 p-7">
+              <h3 className="text-xl font-bold text-gray-800 mb-2">
+                Robotics Lab With Trainer
+              </h3>
+              <p className="text-sm text-gray-600 mb-4">
+                Ideal for schools seeking turnkey execution where Stackenzo deploys dedicated robotics and STEM trainers on campus.
+              </p>
+              <ul className="space-y-2 text-sm text-gray-700">
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="w-4 h-4 text-[#F04A06] mt-0.5 shrink-0" />
+                  <span>Full equipment setup, robotics kits, electronics, and 3D printing station</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="w-4 h-4 text-[#F04A06] mt-0.5 shrink-0" />
+                  <span>Dedicated Stackenzo trainer conducting weekly hands-on lab sessions</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="w-4 h-4 text-[#F04A06] mt-0.5 shrink-0" />
+                  <span>Student project mentoring, demonstrations, and inter-school showcase prep</span>
+                </li>
+              </ul>
+            </div>
+
+            <div className="rounded-2xl border border-gray-200 bg-white p-7">
+              <h3 className="text-xl font-bold text-gray-800 mb-2">
+                Robotics Lab Without Trainer
+              </h3>
+              <p className="text-sm text-gray-600 mb-4">
+                Designed for schools with internal computer science or science faculty who want complete hardware, curriculum, and orientation support.
+              </p>
+              <ul className="space-y-2 text-sm text-gray-700">
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="w-4 h-4 text-[#C5531A] mt-0.5 shrink-0" />
+                  <span>Turnkey hardware installation, robotics kits, sensors, and lab layout</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="w-4 h-4 text-[#C5531A] mt-0.5 shrink-0" />
+                  <span>Structured grade-wise STEM &amp; robotics curriculum manuals for teachers</span>
+                </li>
+                <li className="flex items-start gap-2">
+                  <CheckCircle className="w-4 h-4 text-[#C5531A] mt-0.5 shrink-0" />
+                  <span>Faculty onboarding orientation and ongoing remote technical support</span>
+                </li>
+              </ul>
+            </div>
+          </div>
+
+          <div className="rounded-2xl border border-gray-200 bg-[#FFF4ED]/35 p-6 sm:p-8 flex flex-col lg:flex-row lg:items-center justify-between gap-6">
+            <div>
+              <h3 className="text-lg font-bold text-gray-800">
+                School Robotics Lab Setup Availability &amp; Guides
+              </h3>
+              <div className="mt-3 flex flex-wrap gap-2">
+                {LOCAL_SEO_LIST.map((loc) => (
+                  <Link
+                    key={loc.slug}
+                    to={`/locations/${loc.slug}`}
+                    className="rounded-full bg-white border border-gray-200 px-3.5 py-1.5 text-xs font-semibold text-gray-700 hover:border-[#F04A06] hover:text-[#F04A06] transition-colors"
+                  >
+                    {loc.city}
+                  </Link>
+                ))}
+                <Link
+                  to="/blog/how-to-establish-a-robotics-lab-in-schools"
+                  className="rounded-full bg-white border border-gray-200 px-3.5 py-1.5 text-xs font-semibold text-[#F04A06] hover:border-[#F04A06] transition-colors"
+                >
+                  Read Lab Setup Guide
+                </Link>
+              </div>
+            </div>
+            <Link
+              to="/LabContact"
+              onClick={() => trackConversion("robotics_lab_demo_click", { source: "labsetup_models" })}
+              className="inline-flex items-center gap-2 rounded-full bg-[#F04A06] hover:bg-[#C5531A] px-6 py-3 text-sm font-bold text-white shadow-md transition-colors shrink-0 self-start lg:self-auto"
+            >
+              <span>Request Robotics Lab Demo</span>
+              <ArrowRight className="w-4 h-4" />
+            </Link>
           </div>
         </div>
       </section>
