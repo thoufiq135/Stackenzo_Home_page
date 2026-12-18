@@ -27,7 +27,7 @@ const EASE_BACK = [0.34, 1.56, 0.64, 1];
 function Reveal({ children, className = "", from = "bottom", once = true }) {
   const ref = useRef(null);
   const inV = useInView(ref, { once, margin: "-55px" });
-  
+
   const variants = {
     hidden: { opacity: 0, y: from === 'bottom' ? 40 : -40 },
     visible: { opacity: 1, y: 0 },
@@ -295,7 +295,7 @@ export default function ContactPage() {
                 <h2 className="text-3xl sm:text-4xl font-bold mt-2 text-gray-800">We're Here to Help</h2>
                 <div className="w-20 h-1 bg-gradient-to-r from-[#F04A06] to-[#D4AF37] mt-4 rounded" />
                 <p className="text-gray-500 mt-4">
-                  Whether you have questions about our robotics programs, want to schedule a demo, 
+                  Whether you have questions about our robotics programs, want to schedule a demo,
                   or need support, our team is ready to assist you.
                 </p>
               </div>
@@ -309,7 +309,7 @@ export default function ContactPage() {
                   <h4 className="font-bold text-gray-800">Call Us Directly</h4>
                   <p className="text-sm text-gray-500 mt-1">Available 9AM - 6PM</p>
                   <a href="tel:+919876543210" className="text-[#F04A06] font-bold text-lg hover:underline block mt-2">
-                    +91 9247577907
+                    +91 7815999960
                   </a>
                 </div>
 
